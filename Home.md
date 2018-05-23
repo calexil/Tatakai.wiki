@@ -1,9 +1,6 @@
 # Welcome to the Tatakai wiki!
 
-## Character Ideas
+## Base Mechanics
 
-### Sara Littlefoot
+## [Character Suggestions](https://github.com/calexil/Tatakai/wiki/Suggestions-For-Characters)
 
-*
-*
-*
