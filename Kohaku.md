@@ -1,1 +1,7 @@
 Kohaku
+
+## Suggestions
+
+## Story
+
+## Moves
