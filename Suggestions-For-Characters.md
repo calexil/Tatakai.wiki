@@ -1,3 +1,5 @@
 # Suggestions For Characters
 
-## General Suggestions
+## [General Suggestions](https://github.com/calexil/Tatakai/wiki/General-Character-Suggestions)
+
+## [Character Specific Suggestions]()
